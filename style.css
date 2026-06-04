@@ -1,0 +1,118 @@
+/* =========================
+   GLOBAL STYLES (APPLIES TO ALL PAGE)
+   ========================= */
+
+body {
+    font-family: Arial, sans-serif;
+
+    /* Background color of entire page */
+    background-color: #f0f0f0;
+
+    /* Remove default browser spacing */
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   HEADER SECTION
+   ========================= */
+
+header {
+    background-color: #333;
+    color: white;
+
+    padding: 20px;
+
+    /* FLEXBOX: used to center content easily */
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+}
+
+/* =========================
+   NAVIGATION BAR
+   ========================= */
+
+nav {
+    background-color: #444;
+    padding: 10px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* space between links */
+}
+
+/* Styling navigation links */
+nav a {
+    color: white;
+    text-decoration: none; /* removes underline */
+
+    /* spacing between links (extra safety) */
+    margin: 0 10px;
+}
+
+/* =========================
+   MAIN SECTION
+   ========================= */
+
+section {
+    padding: 20px;
+
+    background-color: white;
+
+    /* spacing outside the section */
+    margin: 20px;
+
+    /* rounded corners for modern look */
+    border-radius: 10px;
+}
+
+/* =========================
+   FLEXBOX CONTAINER (LEARNING AREA)
+   ========================= */
+
+.container {
+    display: flex;
+
+    /* centers items horizontally */
+    justify-content: center;
+
+    /* centers items vertically */
+    align-items: center;
+
+    /* space between boxes */
+    gap: 20px;
+
+    height: 300px;
+
+    background-color: #eee;
+}
+
+/* =========================
+   BOX ELEMENTS
+   ========================= */
+
+.box {
+    width: 100px;
+    height: 100px;
+
+    background-color: tomato;
+
+    /* uncomment if you want centered text later */
+    /* text-align: center;
+       padding: 20px;
+       color: white; */
+}
+
+/* =========================
+   FOOTER SECTION
+   ========================= */
+
+footer {
+    text-align: center;
+
+    padding: 15px;
+
+    background-color: #333;
+    color: white;
+}
